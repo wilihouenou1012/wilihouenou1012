@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Will (Kuassi Houenou)
 
-<!--
-**wilihouenou1012/wilihouenou1012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Network and IT support technician in Dallas, TX, working toward the CCNA**
 
-Here are some ideas to get you started:
+I have 5+ years across field technician work, helpdesk and Level 2–3 support, identity and access management, and shift-based operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I bring
+- Fiber testing, copper cabling, rack and stack, device staging
+- ServiceNow / ITSM, SLA discipline, troubleshooting and documentation
+- Hands-on practice on a home Cisco lab
+
+## Education and certifications
+- Bachelor's Degree in IT
+- AWS Certified Cloud Practitioner
+- Agile Software Development foundational credential
+- CCNA 200-301 v2.0: in progress (target: March 2027)
+
+## Current project
+[My 90-day CCNA lab journal](https://github.com/USERNAME/ccna-90-day-lab)
